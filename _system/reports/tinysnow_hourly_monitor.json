@@ -1,9 +1,9 @@
 {
   "schema_version": "tinysnow.hourly-monitor-report.1",
   "role": "MONITOR_REPORT_ONLY",
-  "generated_at_utc": "2026-12-26T16:01:08.306555Z",
+  "generated_at_utc": "2026-12-26T20:38:38.833620Z",
   "experiment_branch": "v4c-universal-product-engine",
-  "experiment_head": "4f855891567b384fb0924c41ebab54b28f881f4d",
+  "experiment_head": "1236b71780f4df94967777223c1fcb2b7954deb9",
   "main_head": "4fce2e561a1a4207a700a37b82db450e717c9fa2",
   "stable_head": "5d49f061e140813b3d229520e9e530f86b27b640",
   "checkpoint": {
